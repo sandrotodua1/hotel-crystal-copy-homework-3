@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crystal Hotel & Spa — ბაკურიანი</title>
+  <link href="styles.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">crystal <span>HOTEL & SPA</span></a>
+      <nav class="nav">
+        <a href="#about">ჩვენ შესახებ</a>
+        <a href="#rooms">ნომრები</a>
+        <a href="#spa">სპა ცენტრი</a>
+        <a href="#services">სერვისები</a>
+        <a href="#gallery">გალერეა</a>
+        <a href="#contact">კონტაქტი</a>
+      </nav>
+      <a class="btn primary" href="#book">დაჯავშნე</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <h1>5 ვარსკვლავიანი სასტუმრო ბაკურიანში</h1>
+      <p>Crystal Hotel & Spa — თქვენი დასვენება მთაში</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn light">დაგეგმე ვიზიტი</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking (static form) -->
+  <section class="booking" id="book">
+    <div class="container">
+      <h2>შეარჩიე თარიღი</h2>
+      <form class="booking-form">
+        <label>
+          შესვლა
+          <input type="date" />
+        </label>
+        <label>
+          გასვლა
+          <input type="date" />
+        </label>
+        <label>
+          ზრდასრული
+          <select>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+        </label>
+        <label>
+          ბავშვი
+          <select>
+            <option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+        </label>
+        <button class="btn primary" type="button">ძებნა</button>
+      </form>
+      
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about container" id="about">
+    <div class="about-text">
+      <h2>ჩვენ შესახებ</h2>
+      <p>
+        კრისტალ ჰოტელ & სპა მდებარეობს სამთო-სათხილამურო კურორტ ბაკურიანში, თბილისიდან 185 კმ-ში,
+        კრისტალის საკურორტო ზონაში. სასტუმროში ისარგებლებთ საცურაო აუზით, სპა და ფიტნეს ცენტრით,
+        ჯაკუზით, საუნით, თურქული ჰამამით და სხვა სერვისებით.
+      </p>
+      <ul class="ticks">
+        <li>უმაღლესი ხარისხის მომსახურება</li>
+        <li>პრაქტიკული ადგილმდებარეობა</li>
+        <li>შესანიშნავი ხედები</li>
+      </ul>
+    </div>
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1551775791-13d7a8c06a0b?q=80&w=1600&auto=format&fit=crop" alt="Hotel exterior in mountains" />
+    </div>
+  </section>
+
+  <!-- Features band -->
+  <section class="features" id="services">
+    <div class="container features-grid">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1540155945626-14493bd3db0b?q=80&w=800&auto=format&fit=crop" alt="Gondola lift" />
+        <h3>საბაგირო & ტრასა</h3>
+        <p>გონდოლებიანი და სავარძლის ტიპის საბაგიროები, მრავალფეროვანი სათხილამურო ხაზები.</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800&auto=format&fit=crop" alt="Pools & spa" />
+        <h3 id="spa">აუზები და სპა</h3>
+        <p>დახურული აუზი, საუნა, ჰამამი და განტვირთვის პროცედურები.</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=800&auto=format&fit=crop" alt="Restaurants" />
+        <h3>რესტორნები</h3>
+        <p>კაფეები და რესტორნები ყველა ტიპის დამსვენებლისთვის.</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop" alt="Ice rink" />
+        <h3>გართობა</h3>
+        <p>ყინულის მოედანი, თუბინგი და ზამთრის აქტივობები.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section class="rooms container" id="rooms">
+    <header class="section-head">
+      <h2>ჩვენი ნომრები</h2>
+      <p>შეარჩიე იდეალური ნომერი სასიამოვნო დასვენებისთვის</p>
+    </header>
+    <div class="room-grid">
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3b2d95?q=80&w=1600&auto=format&fit=crop" alt="Standard room" />
+        </div>
+        <div class="room-body">
+          <h3>ორადგილიანი სტანდარტი</h3>
+          <ul class="meta">
+            <li>2 სტუმარი</li><li>twin / double</li><li>25 მ²</li>
+          </ul>
+          <a class="btn outline" href="#">მეტის ნახვა</a>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://hotelcrystal.ge/wp-content/uploads/2022/07/double_lux_5.jpg" alt="Double suite" />
+        </div>
+        <div class="room-body">
+          <h3>ორადგილიანი ლუქსი</h3>
+          <ul class="meta">
+            <li>2 სტუმარი</li><li>double</li><li>57 მ²</li>
+          </ul>
+          <a class="btn outline" href="#">მეტის ნახვა</a>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1600&auto=format&fit=crop" alt="Family suite" />
+        </div>
+        <div class="room-body">
+          <h3>საოჯახო ლუქსი</h3>
+          <ul class="meta">
+            <li>4 სტუმარი</li><li>double + 2 single</li><li>81 მ²</li>
+          </ul>
+          <a class="btn outline" href="#">მეტის ნახვა</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo--footer">crystal <span>HOTEL & SPA</span></div>
+        <p>Made for study purposes. ყველა უფლება ნარჩუნდება მათ მფლობელებზე.</p>
+      </div>
+      <div class="footer-col">
+        <h4>მენიუ</h4>
+        <ul>
+          <li><a href="#about">ჩვენ შესახებ</a></li>
+          <li><a href="#rooms">ნომრები</a></li>
+          <li><a href="#services">სერვისები</a></li>
+          <li><a href="#book">დაჯავშნე</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>კონტაქტი</h4>
+        <ul>
+          <li>0322 111 088</li>
+          <li>+995 595 461 461</li>
+          <li>Bakuriani, Georgia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© Crystal Hotel & Spa — დესკტოპი, სასკოლო კოპია</p>
+    </div>
+  </footer>
+</body>
+</html>
